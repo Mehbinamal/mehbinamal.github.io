@@ -622,19 +622,6 @@ a:focus-visible {
   font-weight: 700;
 }
 
-.skills-stat span:first-child {
-  font-size: 34px;
-  font-weight: 800;
-  letter-spacing: -0.07em;
-}
-
-.skills-stat span:last-child {
-  color: var(--mute);
-  font-size: 13px;
-  font-weight: 700;
-  text-align: right;
-}
-
 .experience-list {
   margin: 0;
   padding: 0;
@@ -729,81 +716,141 @@ a:focus-visible {
   margin-bottom: auto;
 }
 
+.achievement-list {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 14px;
+}
+
 .achievement-card {
-  min-height: 190px;
+  position: relative;
+  grid-column: span 5;
+  min-height: 270px;
   display: flex;
-  align-items: center;
-  gap: 28px;
-  padding: 26px;
-  border: 1.5px solid var(--ink);
-  border-radius: 26px;
-  background: var(--ink);
-  color: var(--bg);
-}
-
-.achievement-placement {
-  flex: 0 0 auto;
-  color: var(--bg) !important;
-  font-family: var(--serif);
-  font-size: clamp(54px, 9vw, 96px) !important;
-  font-style: italic;
-  letter-spacing: -0.05em;
-  line-height: 0.9 !important;
-}
-
-.achievement-card h3 {
-  color: var(--bg);
-}
-
-.achievement-card p {
-  color: var(--bg);
-}
-
-.achievement-mark {
-  margin-left: auto;
-  color: var(--bg);
-  font-size: 38px;
-}
-
-.skills-content {
-  display: grid;
-  grid-template-columns: minmax(0, 8fr) minmax(220px, 4fr);
-  gap: 30px;
-}
-
-.skills-category {
-  display: grid;
-  grid-template-columns: minmax(150px, 3fr) minmax(0, 9fr);
-  gap: 18px;
-  padding: 18px 0;
-  border-top: 1.5px solid var(--line);
-}
-
-.skills-category h3 {
-  margin: 0;
-  font-size: 15px;
-  font-weight: 800;
-}
-
-.skills-stats {
-  display: grid;
-  grid-template-rows: 1fr;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 34px;
+  overflow: hidden;
+  padding: 24px;
   border: 1.5px solid var(--line);
   border-radius: 26px;
   background: var(--card);
+  color: var(--ink);
 }
 
-.skills-stat {
+.achievement-card:first-child {
+  grid-column: span 7;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.achievement-topline {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 18px 22px;
-  border-bottom: 1.5px solid var(--line);
 }
 
-.skills-stat:last-child {
-  border-bottom: 0;
+.achievement-type {
+  padding: 6px 9px;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.achievement-index {
+  font-family: var(--serif);
+  font-size: 27px;
+  font-style: italic;
+}
+
+.achievement-copy {
+  max-width: 470px;
+}
+
+.achievement-placement {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-style: italic;
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+}
+
+.achievement-card .achievement-placement {
+  margin: 0 0 12px;
+  color: inherit;
+  font-size: clamp(44px, 6vw, 68px);
+  line-height: 0.9;
+}
+
+.achievement-card h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.achievement-detail {
+  margin: 0;
+  color: var(--mute);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.achievement-card:first-child .achievement-detail {
+  color: var(--on-accent);
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.skills-category:first-child,
+.skills-category:last-child {
+  grid-column: 1 / -1;
+}
+
+.skills-category {
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 22px;
+  border: 1.5px solid var(--line);
+  border-radius: 24px;
+  background: var(--card);
+  color: var(--ink);
+}
+
+.skills-category h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.skills-category .tag-list li {
+  border-color: currentColor;
+}
+
+.skills-category:first-child {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.skills-category:last-child {
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .contact-section {
@@ -1009,13 +1056,14 @@ a:focus-visible {
 
   .experience-entry,
   .education-grid,
-  .skills-content {
+  .skills-list,
+  .achievement-list {
     grid-template-columns: 1fr;
   }
 
-  .skills-category {
-    grid-template-columns: 1fr;
-    gap: 12px;
+  .achievement-card,
+  .achievement-card:first-child {
+    grid-column: 1;
   }
 
   .contact-section {
@@ -1124,20 +1172,6 @@ a:focus-visible {
   .achievement-card {
     padding: 20px;
     border-radius: 23px;
-  }
-
-  .achievement-card {
-    align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 14px;
-  }
-
-  .achievement-card > div {
-    align-self: center;
-  }
-
-  .achievement-mark {
-    display: none;
   }
 
   .site-footer {

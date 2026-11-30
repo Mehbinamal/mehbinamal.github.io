@@ -296,11 +296,6 @@ export const portfolio = {
         detail:
           "National hackathon · AI-powered agricultural insurance claim resolution platform",
       },
-      {
-        placement: "2nd Place",
-        title: "Hackathon",
-        detail: "Event and project details coming soon.",
-      },
     ],
   },
   skills: {
@@ -374,19 +369,11 @@ export const portfolio = {
           "Postman",
           "Figma",
           "VS Code",
-        ],
-      },
-      {
-        name: "Additional tools",
-        items: [
           "Terminal",
           "NPM",
           "Agile/Scrum",
         ],
       },
-    ],
-    stats: [
-      { value: "44+", label: "GitHub repositories" },
     ],
   },
   contact: {

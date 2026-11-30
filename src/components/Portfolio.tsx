@@ -381,14 +381,19 @@ function AchievementsSection() {
         title={achievements.title}
       />
       <div className="achievement-list">
-        {achievements.entries.map((achievement) => (
-          <article className="achievement-card" key={achievement.placement}>
-            <p className="achievement-placement">{achievement.placement}</p>
-            <div>
-              <h3>{achievement.title}</h3>
-              <p>{achievement.detail}</p>
+        {achievements.entries.map((achievement, index) => (
+          <article className="achievement-card" key={achievement.title}>
+            <div className="achievement-topline">
+              <span className="achievement-type">Hackathon result</span>
+              <span className="achievement-index">
+                {String(index + 1).padStart(2, "0")}
+              </span>
             </div>
-            <span className="achievement-mark" aria-hidden="true">✳</span>
+            <div className="achievement-copy">
+              <p className="achievement-placement">{achievement.placement}</p>
+              <h3>{achievement.title}</h3>
+              <p className="achievement-detail">{achievement.detail}</p>
+            </div>
           </article>
         ))}
       </div>
@@ -407,27 +412,17 @@ function SkillsSection() {
         title={skills.title}
         description={skills.description}
       />
-      <div className="skills-content">
-        <div className="skills-list">
-          {skills.categories.map((category) => (
-            <div className="skills-category" key={category.name}>
-              <h3>{category.name}</h3>
-              <ul className="tag-list">
-                {category.items.map((skill) => (
-                  <li key={skill}>{skill}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-        <div className="skills-stats">
-          {skills.stats.map((stat) => (
-            <div className="skills-stat" key={stat.label}>
-              <span>{stat.value}</span>
-              <span>{stat.label}</span>
-            </div>
-          ))}
-        </div>
+      <div className="skills-list">
+        {skills.categories.map((category) => (
+          <article className="skills-category" key={category.name}>
+            <h3>{category.name}</h3>
+            <ul className="tag-list">
+              {category.items.map((skill) => (
+                <li key={skill}>{skill}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
       </div>
     </section>
   );
