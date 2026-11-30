@@ -54,7 +54,7 @@ const About = () => {
               className="group bg-gradient-to-r from-primary to-secondary hover:shadow-lg hover:shadow-primary/50"
             >
               <a 
-                href="https://drive.google.com/file/d/17UfmpHcHnE5cykSQfwmo8Ckwmkz7jGwr/view?usp=sharing" 
+                href="https://drive.google.com/file/d/1ZCW24X9UBl0CUt0hBU931QLaVngKNOf_/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center"

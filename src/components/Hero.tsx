@@ -73,7 +73,7 @@ const Hero = () => {
                 className="group"
               >
                 <a 
-                  href="https://drive.google.com/file/d/17UfmpHcHnE5cykSQfwmo8Ckwmkz7jGwr/view?usp=sharing" 
+                  href="https://drive.google.com/file/d/1ZCW24X9UBl0CUt0hBU931QLaVngKNOf_/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2"
