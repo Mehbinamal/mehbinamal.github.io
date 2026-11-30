@@ -2,6 +2,7 @@ export const portfolio = {
   name: "Amal Mehabin P",
   subtitle: "AI & Data Science · CUSAT",
   email: "mehbinamal6@gmail.com",
+  phone: "+91 8330801327",
   location: "Malappuram, Kerala, India",
   resumeHref:
     "https://drive.google.com/file/d/1ZCW24X9UBl0CUt0hBU931QLaVngKNOf_/view?usp=sharing",
@@ -20,7 +21,7 @@ export const portfolio = {
     titleEmphasis: "read",
     titleEnd: " & reason.",
     description:
-      "Amal Mehabin P — Integrated MSc student in AI & Data Science at CUSAT. I build agents, retrieval systems and language tools.",
+      "Computer Science student specialising in AI & Data Science at CUSAT. I build backend services, full-stack apps and AI-powered systems.",
     linkText: "A few things I’ve built",
     linkHref: "#projects",
   },
@@ -31,7 +32,7 @@ export const portfolio = {
     jpeg: "/amal.jpg",
   },
   stats: [
-    { value: "9.23", label: "CGPA", detail: "Integrated MSc" },
+    { value: "9.15", label: "CGPA", detail: "Integrated MSc" },
     { value: "5+", label: "Hackathons", detail: "Joined & organised" },
   ],
   marquee: {
@@ -43,6 +44,22 @@ export const portfolio = {
     title: "Made with intent.",
   },
   projects: [
+    {
+      title: "Kurippu — WhatsApp Ordering Assistant",
+      category: "AI / ML",
+      description:
+        "A WhatsApp ordering assistant for small vendors that turns conversational customer messages into structured product orders, with product matching and order-processing workflows.",
+      tags: ["Python", "FastAPI", "Gemma 4 4B"],
+    },
+    {
+      title: "BSMamba2 — Band-Split Music Source Separation",
+      category: "AI / ML",
+      description:
+        "A deep-learning vocal separation model for MUSDB18HQ, combining frequency-band representations with bidirectional Mamba2 blocks and source-separation evaluation.",
+      tags: ["Python", "PyTorch", "Mamba2", "MUSDB18HQ"],
+      href: "https://github.com/Mehbinamal/Mamba_project",
+      hrefLabel: "Source code",
+    },
     {
       title: "ICU Patient Monitoring Platform",
       category: "Hackathon",
@@ -77,8 +94,8 @@ export const portfolio = {
       title: "My Attendance Pal",
       category: "Web Development",
       description:
-        "An attendance management system for students and faculty, with Supabase integration.",
-      tags: ["React", "Node.js", "Tailwind CSS", "Supabase"],
+        "Attendance-tracking SaaS for students and faculty with automated attendance and bunk calculations, Supabase authentication and database operations, deployed on a custom domain.",
+      tags: ["React", "TypeScript", "Supabase"],
       href: "https://my-attendance-pal.vercel.app/",
       hrefLabel: "Live site",
       repoHref: "https://github.com/Mehbinamal/myAttendancePal",
@@ -110,8 +127,10 @@ export const portfolio = {
       title: "Hey Delulu — CUSAT Valentine’s Confessions",
       category: "Web Development",
       description:
-        "A confessions site for CUSAT students to share feelings anonymously, with shareable cards and a polished interface.",
-      tags: ["Vite", "React", "TypeScript", "Tailwind CSS"],
+        "An anonymous confession platform with moderation, rate limiting, admin controls and Instagram-ready share cards, with over 500 submissions.",
+      tags: ["React", "TypeScript", "Firebase", "Firestore"],
+      href: "https://hey-delulu.vercel.app/",
+      hrefLabel: "Live site",
     },
     {
       title: "CivicLens 🏛️",
@@ -140,7 +159,7 @@ export const portfolio = {
       title: "Book My Barber",
       category: "Web Development",
       description:
-        "A platform for booking a barber appointment.",
+        "A barber appointment booking platform built with AWS authentication, database and hosting services.",
       tags: [
         "React",
         "Node.js",
@@ -153,65 +172,31 @@ export const portfolio = {
       hrefLabel: "Live site",
       repoHref: "https://github.com/Mehbinamal/BookMyBarber",
     },
+    {
+      title: "Voice Call Quality Analysis",
+      category: "Data Science",
+      description:
+        "Analysed over 400,000 telecom records using statistical tests to investigate voice-call quality.",
+      tags: ["R", "ANOVA", "Chi-Square", "Data analysis"],
+    },
   ],
   about: {
     title: "A bit about me",
     paragraphs: [
-      "I’m drawn to the back-end work behind useful products: making services dependable, data accessible and systems easy to extend.",
-      "Outside coding, I contribute to open-source projects and enjoy helping others learn through technology.",
+      "I’m a Computer Science student specialising in AI and Data Science at CUSAT, with experience building backend services, full-stack applications and AI-powered systems.",
+      "I’m interested in Python, JavaScript, REST APIs, databases, machine learning and LLM-based architectures. Outside coding, I contribute to open-source projects and help others learn through technology.",
     ],
   },
   experience: {
     title: "Experience & leadership",
     entries: [
       {
-        title: "NSS Leader",
-        organization: "GHSS Kunnakkavu",
-        period: "2020–2022",
+        title: "Main Organizer, MEDHA ’26",
+        organization: "CUSAT Techno-Management Fest",
+        period: "2026",
         description:
-          "Led social outreach initiatives, including campus clean-up drives, awareness campaigns and community service programmes.",
-        skills: ["Leadership", "Community outreach", "Team management"],
-      },
-      {
-        title: "Co-lead, TinkerHub DCS",
-        organization: "Cochin University of Science and Technology",
-        period: "2024–2025",
-        description:
-          "Organised technical workshops, hackathons and mentorship sessions to support peer learning and grow the tech community.",
-        skills: [
-          "Event planning",
-          "Community engagement",
-          "Leadership",
-          "Tech education",
-        ],
-      },
-      {
-        title: "Organizer, Make-A-Ton 7.0",
-        organization: "CITTIC CUSAT",
-        period: "2024",
-        description:
-          "Worked on sponsorship and curation for Kerala’s largest hackathon, coordinating with sponsors, mentors and judges.",
-        skills: [
-          "Sponsorship management",
-          "Event coordination",
-          "Team collaboration",
-          "Networking",
-        ],
-      },
-      {
-        title: "Intern",
-        organization: "LeaLabs Technologies",
-        period: "May–July 2025",
-        description:
-          "Built RAG workflows with AutoGen, integrated large language models for automated data workflows, and developed supporting applications.",
-        skills: [
-          "AutoGen",
-          "LLMs",
-          "RAG systems",
-          "Django",
-          "Flutter",
-          "Python",
-        ],
+          "Led overall event planning, coordinating the organising team and the execution of CUSAT’s techno-management fest.",
+        skills: ["Event planning", "Team coordination", "Event execution"],
       },
       {
         title: "Operations Team Member",
@@ -225,6 +210,54 @@ export const portfolio = {
           "Team collaboration",
           "Networking",
         ],
+      },
+      {
+        title: "Software Engineering Intern",
+        organization: "LeaLabs Technologies · Kochi, India",
+        period: "May–July 2025",
+        description:
+          "Built RAG systems and AutoGen multi-agent workflows with LLMs, and developed supporting web and mobile interfaces using Django and Flutter.",
+        skills: [
+          "Python",
+          "AutoGen",
+          "LLMs",
+          "RAG systems",
+          "Django",
+          "Flutter",
+        ],
+      },
+      {
+        title: "Co-Lead, TinkerHub DCS",
+        organization: "CUSAT",
+        period: "2024–2025",
+        description:
+          "Organised technical workshops and hackathon activities, introducing students to Git, GitHub and collaborative development workflows.",
+        skills: [
+          "Workshop facilitation",
+          "Hackathons",
+          "Git & GitHub",
+          "Community leadership",
+        ],
+      },
+      {
+        title: "Organizer — Sponsorship & Curation, Make-A-Ton 7.0",
+        organization: "CITTIC CUSAT",
+        period: "2024",
+        description:
+          "Coordinated sponsor outreach and communication with mentors and judges for a large-scale student hackathon.",
+        skills: [
+          "Sponsorship outreach",
+          "Event coordination",
+          "Mentor & judge liaison",
+        ],
+      },
+      {
+        title: "NSS Leader",
+        organization: "GHSS Kunnakkavu",
+        period: "2020–2022",
+        description:
+          "Led social outreach initiatives, including campus clean-up drives, awareness campaigns and community service programmes.",
+        skills: ["Leadership", "Community outreach", "Team management"],
       },
     ],
   },
@@ -242,16 +275,27 @@ export const portfolio = {
       {
         degree: "Higher Secondary · Biology Science",
         institution: "GHSS Kunnakkavu",
-        period: "2020–2021",
+        period: "2020–2022",
         description:
           "Studied biology science with a focus on physics, chemistry and biology.",
-        achievements: ["98% marks", "Quiz competition participant"],
+        achievements: ["Score: 98%", "Quiz competition participant"],
       },
     ],
   },
   achievements: {
     title: "Achievements",
     entries: [
+      {
+        placement: "Winner",
+        title: "Hacktoberfest 2026 Hackday Kochi",
+        detail: "October 2026 · Kurippu — WhatsApp Ordering Assistant",
+      },
+      {
+        placement: "Top 6",
+        title: "Tech for Agriculture · Jain University",
+        detail:
+          "National hackathon · AI-powered agricultural insurance claim resolution platform",
+      },
       {
         placement: "2nd Place",
         title: "Hackathon",
@@ -264,42 +308,80 @@ export const portfolio = {
     description: "Technologies and tools I’ve worked with.",
     categories: [
       {
+        name: "Languages",
+        items: [
+          "Python",
+          "JavaScript",
+          "TypeScript",
+          "C++",
+          "Dart",
+          "R",
+        ],
+      },
+      {
         name: "Frontend",
         items: [
           "HTML/CSS",
-          "JavaScript",
           "React",
           "Bootstrap",
           "Tailwind CSS",
           "UI/UX design",
           "Responsive design",
+          "Vite",
         ],
       },
       {
         name: "Backend",
         items: [
-          "Python",
           "Node.js",
           "Express",
-          "PostgreSQL",
-          "MongoDB",
-          "RESTful APIs",
-          "SQL basics",
-          "Firebase",
-          "Supabase",
+          "Django",
+          "FastAPI",
+          "REST APIs",
         ],
       },
       {
-        name: "Tools & technologies",
+        name: "Databases",
         items: [
+          "PostgreSQL",
+          "MongoDB",
+          "Firebase Firestore",
+          "Supabase",
+          "DynamoDB",
+        ],
+      },
+      {
+        name: "AI / ML",
+        items: [
+          "PyTorch",
+          "scikit-learn",
+          "RAG",
+          "LLM integration",
+          "Multi-agent systems",
+          "AutoGen",
+          "ChromaDB",
+        ],
+      },
+      {
+        name: "Cloud & tools",
+        items: [
+          "AWS Cognito",
+          "AWS Amplify",
+          "Firebase Functions",
+          "Docker",
           "Git",
           "GitHub",
-          "VS Code",
+          "Postman",
           "Figma",
+          "VS Code",
+        ],
+      },
+      {
+        name: "Additional tools",
+        items: [
           "Terminal",
           "NPM",
           "Agile/Scrum",
-          "Docker",
         ],
       },
     ],
@@ -314,8 +396,20 @@ export const portfolio = {
     footerLink: "Back to the top ↑",
   },
   socialLinks: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/amal-mehabin-p" },
-    { label: "GitHub", href: "https://github.com/mehbinamal" },
-    { label: "Instagram", href: "https://www.instagram.com/amal_mehabin/" },
+    {
+      label: "LinkedIn",
+      symbol: "in",
+      href: "https://www.linkedin.com/in/amal-mehabin-p",
+    },
+    {
+      label: "GitHub",
+      symbol: "GH",
+      href: "https://github.com/mehbinamal",
+    },
+    {
+      label: "Instagram",
+      symbol: "◎",
+      href: "https://www.instagram.com/amal_mehabin/",
+    },
   ],
 };

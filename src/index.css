@@ -852,6 +852,14 @@ a:focus-visible {
   font-weight: 700;
 }
 
+.contact-phone {
+  display: block;
+  width: fit-content;
+  margin-top: 9px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
 .contact-location {
   margin: 10px 0 0;
   font-size: 13px;
@@ -860,21 +868,71 @@ a:focus-visible {
 .contact-socials {
   display: flex;
   flex-wrap: wrap;
-  gap: 9px;
+  gap: 12px;
   justify-content: flex-end;
 }
 
 .contact-socials a {
-  padding: 9px 12px;
-  border: 1.5px solid var(--on-accent);
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 700;
-  white-space: nowrap;
+  min-width: 126px;
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  grid-template-rows: 1fr 1fr;
+  align-items: center;
+  column-gap: 10px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 3px 3px 0 var(--line);
+  color: var(--ink);
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
 }
 
-.contact-socials a span {
-  margin-left: 4px;
+.contact-socials a:hover {
+  transform: translate(2px, 2px) rotate(-1deg);
+  box-shadow: 1px 1px 0 var(--on-accent);
+  background: var(--bg);
+}
+
+.social-symbol {
+  width: 42px;
+  height: 42px;
+  grid-row: 1 / -1;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--on-accent);
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.07em;
+}
+
+.contact-socials a:last-child .social-symbol {
+  font-size: 29px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.social-label {
+  align-self: end;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.social-arrow {
+  align-self: start;
+  color: var(--mute);
+  font-size: 12px;
+}
+
+.contact-socials a:focus-visible {
+  outline-color: var(--on-accent);
 }
 
 .visually-hidden {

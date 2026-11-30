@@ -453,6 +453,12 @@ function ContactSection() {
         <a className="contact-email-link" href={`mailto:${portfolio.email}`}>
           {portfolio.email}
         </a>
+        <a
+          className="contact-phone"
+          href={`tel:${portfolio.phone.replace(/[^\d+]/g, "")}`}
+        >
+          {portfolio.phone}
+        </a>
         <p className="contact-location">{portfolio.location}</p>
       </div>
       <div className="contact-socials">
@@ -462,8 +468,13 @@ function ContactSection() {
             href={social.href}
             target="_blank"
             rel="noreferrer"
+            aria-label={`Visit Amal’s ${social.label} profile`}
           >
-            {social.label} <span aria-hidden="true">↗</span>
+            <span className="social-symbol" aria-hidden="true">
+              {social.symbol}
+            </span>
+            <span className="social-label">{social.label}</span>
+            <span className="social-arrow" aria-hidden="true">↗</span>
           </a>
         ))}
       </div>
